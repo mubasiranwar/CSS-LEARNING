@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Course Evaluation Form</title>
+<link rel="stylesheet" href="evaluation.css">
+<style>
+    body { font-family: Arial, Helvetica, sans-serif; font-size: 13px; margin: 20px; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: 20px; }
+    th, td { border: 1px solid #000; padding: 5px; text-align: left; }
+    th { text-align: center; }
+    .title { text-align: center; font-size: 16px; font-weight: bold; }
+    fieldset { border: 1px solid #000; margin-bottom: 20px; }
+    legend { font-weight: bold; }
+    .center { text-align: center; }
+    
+</style>
+</head>
+<body>
+
+<h2 class="title">
+    University of Engineering &amp; Technology Peshawar Pakistan<br>
+    Department of Computer Systems Engineering<br>
+    Course Evaluation Form
+</h2>
+
+<form action="#" method="post">
+
+<!-- SECTION 1: Student and Course Information -->
+<fieldset>
+    <legend>Student and Course Information</legend>
+
+    <p>
+        Student Name:
+        <input type="text" name="student_name" size="30" required>
+        &nbsp;&nbsp;
+        Registration No:
+        <input type="text" name="reg_no" size="20" required>
+    </p>
+
+    <p>
+        Semester:
+        <select name="semester">
+            <option value="6">6th</option>
+            <option value="7">7th</option>
+            <option value="8">8th</option>
+        </select>
+        &nbsp;&nbsp;
+        Section:
+        <input type="radio" name="section" value="A" checked> A
+        <input type="radio" name="section" value="B"> B
+        <input type="radio" name="section" value="C"> C
+    </p>
+
+    <p>
+        Course Title: Data Communication &amp; Networks &nbsp;&nbsp;
+        Course Code: CSE-303 &nbsp;&nbsp;
+        Instructor: Engr. Ihsan Ul Haq
+    </p>
+
+    <p>
+        Date:
+        <input type="date" name="date">
+    </p>
+</fieldset>
+
+<!-- SECTION 2: Evaluation -->
+<fieldset>
+    <legend>Evaluation (1 = Poor, 5 = Excellent)</legend>
+
+    <table>
+        <tr>
+            <th>S. No</th>
+            <th>Question</th>
+            <th>1</th>
+            <th>2</th>
+            <th>3</th>
+            <th>4</th>
+            <th>5</th>
+        </tr>
+        <tr>
+            <td class="center">1</td>
+            <td>The course objectives were clearly explained.</td>
+            <td class="center"><input type="radio" name="q1" value="1"></td>
+            <td class="center"><input type="radio" name="q1" value="2"></td>
+            <td class="center"><input type="radio" name="q1" value="3"></td>
+            <td class="center"><input type="radio" name="q1" value="4"></td>
+            <td class="center"><input type="radio" name="q1" value="5"></td>
+        </tr>
+        <tr>
+            <td class="center">2</td>
+            <td>The instructor was well prepared for each lecture.</td>
+            <td class="center"><input type="radio" name="q2" value="1"></td>
+            <td class="center"><input type="radio" name="q2" value="2"></td>
+            <td class="center"><input type="radio" name="q2" value="3"></td>
+            <td class="center"><input type="radio" name="q2" value="4"></td>
+            <td class="center"><input type="radio" name="q2" value="5"></td>
+        </tr>
+        <tr>
+            <td class="center">3</td>
+            <td>The course content was delivered according to the outline.</td>
+            <td class="center"><input type="radio" name="q3" value="1"></td>
+            <td class="center"><input type="radio" name="q3" value="2"></td>
+            <td class="center"><input type="radio" name="q3" value="3"></td>
+            <td class="center"><input type="radio" name="q3" value="4"></td>
+            <td class="center"><input type="radio" name="q3" value="5"></td>
+        </tr>
+        <tr>
+            <td class="center">4</td>
+            <td>Assignments and quizzes helped in understanding the subject.</td>
+            <td class="center"><input type="radio" name="q4" value="1"></td>
+            <td class="center"><input type="radio" name="q4" value="2"></td>
+            <td class="center"><input type="radio" name="q4" value="3"></td>
+            <td class="center"><input type="radio" name="q4" value="4"></td>
+            <td class="center"><input type="radio" name="q4" value="5"></td>
+        </tr>
+        <tr>
+            <td class="center">5</td>
+            <td>The instructor encouraged questions and class participation.</td>
+            <td class="center"><input type="radio" name="q5" value="1"></td>
+            <td class="center"><input type="radio" name="q5" value="2"></td>
+            <td class="center"><input type="radio" name="q5" value="3"></td>
+            <td class="center"><input type="radio" name="q5" value="4"></td>
+            <td class="center"><input type="radio" name="q5" value="5"></td>
+        </tr>
+        <tr>
+            <td class="center">6</td>
+            <td>Marking of exams and assignments was fair and timely.</td>
+            <td class="center"><input type="radio" name="q6" value="1"></td>
+            <td class="center"><input type="radio" name="q6" value="2"></td>
+            <td class="center"><input type="radio" name="q6" value="3"></td>
+            <td class="center"><input type="radio" name="q6" value="4"></td>
+            <td class="center"><input type="radio" name="q6" value="5"></td>
+        </tr>
+        <tr>
+            <td class="center">7</td>
+            <td>The lab work supported the theory taught in class.</td>
+            <td class="center"><input type="radio" name="q7" value="1"></td>
+            <td class="center"><input type="radio" name="q7" value="2"></td>
+            <td class="center"><input type="radio" name="q7" value="3"></td>
+            <td class="center"><input type="radio" name="q7" value="4"></td>
+            <td class="center"><input type="radio" name="q7" value="5"></td>
+        </tr>
+    </table>
+</fieldset>
+
+<!-- SECTION 3: Comments -->
+<fieldset>
+    <legend>Comments</legend>
+
+    <p>
+        Which topics did you find most useful? (select one or more)<br>
+        <input type="checkbox" name="topics" value="osi"> OSI Model
+        <input type="checkbox" name="topics" value="routing"> Routing
+        <input type="checkbox" name="topics" value="tcp_ip"> TCP/IP
+        <input type="checkbox" name="topics" value="wireless"> Wireless Networks
+    </p>
+
+    <p>
+        Suggestions for improvement:<br>
+        <textarea name="suggestions" rows="4" cols="70"></textarea>
+    </p>
+
+    <p>
+        Would you recommend this course to other students?
+        <input type="radio" name="recommend" value="yes"> Yes
+        <input type="radio" name="recommend" value="no"> No
+    </p>
+</fieldset>
+
+<p class="center">
+    <input type="submit" value="Submit Evaluation">
+    <input type="reset" value="Reset Form">
+</p>
+
+</form>
+
+</body>
+</html>
